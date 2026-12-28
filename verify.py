@@ -113,7 +113,12 @@ def main():
         check_statements(Path("docs/statements.txt").read_text(encoding="utf8"))
         print("Offline inventory only. Lean was not run.")
         return
-    run(["lake", "--wfail", "--no-cache", "build"])
+    # Full audits have extra Mathlib imports outside the proof library.
+    # Explicit Lake module targets also work without a downloaded cache.
+    targets = ["PolymerGas"]
+    if args.full:
+        targets += ["+Mathlib.Analysis.Complex.ExponentialBounds", "+Mathlib.Algebra.Field.ZMod"]
+    run(["lake", "--wfail", "--no-cache", "build", *targets])
     verify_inventory()
     check_packages()
     library = run(LEAN + ["tools/AuditLibrary.lean"], True)

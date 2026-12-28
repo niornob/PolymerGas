@@ -13,6 +13,8 @@ python3 -I -S -X utf8 verify.py --full
 
 The full run ends with `Passed the full same-kernel checks.` Any failed check stops the script. For a shorter check, omit `--full`. For a quick look at the inventory without Lean, use `--inventory-only`. The last mode compares stored files only.
 
+The full driver explicitly asks Lake to build `Mathlib.Analysis.Complex.ExponentialBounds` and `Mathlib.Algebra.Field.ZMod` for the individual audit files. These imports can be missed by a cache restricted to the main library. The hosted workflow gathers Mathlib imports from all three source directories.
+
 ## What is checked?
 
 1. [SHA256SUMS](../SHA256SUMS) fixes the distributed files. A digest in the same archive detects drift. Authenticate the archive or commit separately. The [source checker](../tools/check.py) follows this repository’s import and naming conventions. It checks coverage, theorem links, the two original implications, and the separate proof of 6.1. It is a text indexer.

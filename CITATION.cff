@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the software revision you checked. Cite the two-author paper separately for the physics results."
 type: software
-version: "0.1.0-rc.1"
+version: "0.1.0-rc.2"
 title: "PolymerGas: Lean proofs for finite-temperature Z_N homological quantum codes"
 authors:
   - family-names: Ishtiaque
@@ -23,5 +23,5 @@ references:
         given-names: Nafiz
       - family-names: Chakroborty
         given-names: Shanto
-    url: "https://github.com/niornob/PolymerGas/blob/v0.1.0-rc.1/paper/draft.pdf"
+    url: "https://github.com/niornob/PolymerGas/blob/v0.1.0-rc.2/paper/draft.pdf"
     year: 2026
