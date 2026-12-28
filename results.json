@@ -23,7 +23,7 @@
       "audit": "audit/StageB.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:spatial-WT",
-      "tex_line": 359,
+      "tex_line": 363,
       "page": "results/2.1.md",
       "draft_page": 5,
       "tex_reference": "2.1"
@@ -46,7 +46,7 @@
       "audit": "audit/Neutral.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "eq:Z-0",
-      "tex_line": 484,
+      "tex_line": 488,
       "page": "results/2.2.md",
       "draft_page": 6,
       "tex_reference": "2.23"
@@ -69,7 +69,7 @@
       "audit": "audit/Decorated.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:spatially-decorated-spacetime",
-      "tex_line": 788,
+      "tex_line": 792,
       "page": "results/2.3.md",
       "draft_page": 8,
       "tex_reference": "2.3"
@@ -92,7 +92,7 @@
       "audit": "audit/Decorated.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:ZtwistedSpatial",
-      "tex_line": 1226,
+      "tex_line": 1230,
       "page": "results/2.4.md",
       "draft_page": 10,
       "tex_reference": "2.4"
@@ -115,7 +115,7 @@
       "audit": "audit/Local.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:exact-local-defect-expansion",
-      "tex_line": 1433,
+      "tex_line": 1437,
       "page": "results/3.1.md",
       "draft_page": 11,
       "tex_reference": "3.1"
@@ -138,7 +138,7 @@
       "audit": "audit/Closed.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:closed-defect-gas-fixed-charge",
-      "tex_line": 1565,
+      "tex_line": 1569,
       "page": "results/3.2.md",
       "draft_page": 12,
       "tex_reference": "3.2"
@@ -161,7 +161,7 @@
       "audit": "audit/Sectors.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:fourier-resolved-polymer-gas",
-      "tex_line": 1807,
+      "tex_line": 1811,
       "page": "results/3.3.md",
       "draft_page": 14,
       "tex_reference": "3.3"
@@ -253,7 +253,7 @@
       "audit": "audit/Duality.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:KW-fixed-charge-duality",
-      "tex_line": 1937,
+      "tex_line": 1941,
       "page": "results/5.1.md",
       "draft_page": 22,
       "tex_reference": "5.1"
@@ -276,7 +276,7 @@
       "audit": "audit/Duality.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "thm:KW-Trotter-duality",
-      "tex_line": 2056,
+      "tex_line": 2060,
       "page": "results/5.2.md",
       "draft_page": 23,
       "tex_reference": "5.2"
@@ -299,7 +299,7 @@
       "audit": "audit/SectionSix.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "thm:DS-middle-torus",
-      "tex_line": 2505,
+      "tex_line": 2509,
       "page": "results/6.1.md",
       "draft_page": 27,
       "tex_reference": "6.1"
@@ -322,7 +322,7 @@
       "audit": "audit/SectionSix.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "thm:spatial-twist",
-      "tex_line": 2584,
+      "tex_line": 2588,
       "page": "results/6.2.md",
       "draft_page": 28,
       "tex_reference": "6.2"
@@ -345,7 +345,7 @@
       "audit": "audit/SectionSix.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:toric-gauge-consequences",
-      "tex_line": 2789,
+      "tex_line": 2793,
       "page": "results/6.3.md",
       "draft_page": 30,
       "tex_reference": "6.3"
@@ -368,7 +368,7 @@
       "audit": "audit/StageA.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:intertwine",
-      "tex_line": 3401,
+      "tex_line": 3405,
       "page": "results/B.1.md",
       "draft_page": 36,
       "tex_reference": "B.1"
@@ -391,7 +391,7 @@
       "audit": "audit/StageA.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "cor:complexIso",
-      "tex_line": 3437,
+      "tex_line": 3441,
       "page": "results/B.2.md",
       "draft_page": 36,
       "tex_reference": "B.2"
@@ -414,7 +414,7 @@
       "audit": "audit/StageA.lean",
       "tex_source": "draft-sections.tex",
       "tex_label": "prop:choice-dependence",
-      "tex_line": 3588,
+      "tex_line": 3592,
       "page": "results/B.3.md",
       "draft_page": 37,
       "tex_reference": "B.3"
@@ -428,6 +428,6 @@
     ],
     "draft": "2026-12-29",
     "path": "paper/draft.pdf",
-    "sha256": "abf42a31bfbdd918610513a0a2f61e4243690754fcef91f7d422a2969a34664b"
+    "sha256": "b856570f5106b1f3d1b204080d86f15982edf58bea1d19a0493462879d36d82f"
   }
 }

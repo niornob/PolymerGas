@@ -6,7 +6,7 @@ All three differential identities for the degree-reversing maps.
 
 [Proof](../PolymerGas/Geometry/Dual.lean#L105) · [Audit](../audit/StageA.lean) · [Definitions](../docs/statements.txt#L248) · [Comparison notes](../docs/STATEMENT-REVIEW.md) · [All results](../RESULTS.md)
 
-[Companion draft, page 36](../paper/draft.pdf#page=36) · TeX label `prop:intertwine` in `draft-sections.tex`, line 3401.
+[Companion draft, page 36](../paper/draft.pdf#page=36) · TeX label `prop:intertwine` in `draft-sections.tex`, line 3405.
 
 ## Check it in Lean
 

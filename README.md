@@ -4,7 +4,7 @@
 
 Can weak local fields leave thermal topological order intact? Can a spatial twist detect a phase transition when the fields vanish? This library develops the exact spacetime polymer gas, controls its low-activity regime and proves the two off-critical probability limits needed for the twist calculation.
 
-**Release candidate.** The project uses Lean 4.27.0 and a pinned Mathlib revision. The checks below use Lean's own kernel. The correspondence with the physics paper remains a separate review question. No external-kernel result is claimed.
+**Version 0.1.0.** The project uses Lean 4.27.0 and a pinned Mathlib revision. The checks below use Lean's own kernel. The correspondence with the physics paper remains a separate review question. No external-kernel result is claimed.
 
 [Read the draft](paper/draft.pdf) · [All 18 results](RESULTS.md) · [Paper comparison](docs/STATEMENT-REVIEW.md) · [Verification guide](docs/VERIFICATION.md) · [Software credit and AI use](docs/CREDITS.md)
 

@@ -6,7 +6,7 @@ At fixed fillings the change descends to homology. Both-boundary linking is cano
 
 [Proof](../PolymerGas/Geometry/Linking.lean#L125) · [Audit](../audit/StageA.lean) · [Definitions](../docs/statements.txt#L248) · [Comparison notes](../docs/STATEMENT-REVIEW.md) · [All results](../RESULTS.md)
 
-[Companion draft, page 37](../paper/draft.pdf#page=37) · TeX label `prop:choice-dependence` in `draft-sections.tex`, line 3588.
+[Companion draft, page 37](../paper/draft.pdf#page=37) · TeX label `prop:choice-dependence` in `draft-sections.tex`, line 3592.
 
 ## Check it in Lean
 

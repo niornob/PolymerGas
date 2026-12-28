@@ -6,7 +6,7 @@ Degreewise equivalences commute with the differentials.
 
 [Proof](../PolymerGas/Geometry/Dual.lean#L118) · [Audit](../audit/StageA.lean) · [Definitions](../docs/statements.txt#L248) · [Comparison notes](../docs/STATEMENT-REVIEW.md) · [All results](../RESULTS.md)
 
-[Companion draft, page 36](../paper/draft.pdf#page=36) · TeX label `cor:complexIso` in `draft-sections.tex`, line 3437.
+[Companion draft, page 36](../paper/draft.pdf#page=36) · TeX label `cor:complexIso` in `draft-sections.tex`, line 3441.
 
 ## Check it in Lean
 
