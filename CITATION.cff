@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Please cite the software revision you checked. Cite the two-author paper separately for the physics results."
+type: software
+version: "0.1.0-rc.1"
+title: "PolymerGas: Lean proofs for finite-temperature Z_N homological quantum codes"
+authors:
+  - family-names: Ishtiaque
+    given-names: Nafiz
+repository-code: "https://github.com/niornob/PolymerGas"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - homological quantum codes
+  - thermal topological order
+  - cluster expansion
+  - plaquette random-cluster model
+  - homological percolation
+references:
+  - type: unpublished
+    title: "An exact spacetime polymer gas for finite-temperature Z_N homological quantum codes"
+    authors:
+      - family-names: Ishtiaque
+        given-names: Nafiz
+      - family-names: Chakroborty
+        given-names: Shanto
+    url: "https://github.com/niornob/PolymerGas/blob/v0.1.0-rc.1/paper/draft.pdf"
+    year: 2026
