@@ -117,7 +117,7 @@
       "tex_label": "prop:exact-local-defect-expansion",
       "tex_line": 1437,
       "page": "results/3.1.md",
-      "draft_page": 11,
+      "draft_page": 12,
       "tex_reference": "3.1"
     },
     {
@@ -140,7 +140,7 @@
       "tex_label": "prop:closed-defect-gas-fixed-charge",
       "tex_line": 1569,
       "page": "results/3.2.md",
-      "draft_page": 12,
+      "draft_page": 13,
       "tex_reference": "3.2"
     },
     {
@@ -163,7 +163,7 @@
       "tex_label": "prop:fourier-resolved-polymer-gas",
       "tex_line": 1811,
       "page": "results/3.3.md",
-      "draft_page": 14,
+      "draft_page": 15,
       "tex_reference": "3.3"
     },
     {
@@ -230,7 +230,7 @@
       "audit": "audit/ThermalOrder.lean",
       "tex_source": "low-activity-section.tex",
       "tex_label": "thm:thermal-order",
-      "tex_line": 468,
+      "tex_line": 469,
       "page": "results/4.4.md",
       "draft_page": 20,
       "tex_reference": "4.4"
@@ -301,7 +301,7 @@
       "tex_label": "thm:DS-middle-torus",
       "tex_line": 2509,
       "page": "results/6.1.md",
-      "draft_page": 27,
+      "draft_page": 28,
       "tex_reference": "6.1"
     },
     {
@@ -347,7 +347,7 @@
       "tex_label": "prop:toric-gauge-consequences",
       "tex_line": 2793,
       "page": "results/6.3.md",
-      "draft_page": 30,
+      "draft_page": 31,
       "tex_reference": "6.3"
     },
     {
@@ -416,7 +416,7 @@
       "tex_label": "prop:choice-dependence",
       "tex_line": 3592,
       "page": "results/B.3.md",
-      "draft_page": 37,
+      "draft_page": 38,
       "tex_reference": "B.3"
     }
   ],
@@ -426,8 +426,8 @@
       "Nafiz Ishtiaque",
       "Shanto Chakroborty"
     ],
-    "draft": "2026-12-29",
+    "draft": "2027-01-02",
     "path": "paper/draft.pdf",
-    "sha256": "b856570f5106b1f3d1b204080d86f15982edf58bea1d19a0493462879d36d82f"
+    "sha256": "b4177f274c7c37c6cfd60501aa17ed25e27c19c2d229586069244e4a599d2e15"
   }
 }

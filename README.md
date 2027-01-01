@@ -53,6 +53,6 @@ The first command after the import shows the result. The second opens the two li
 
 **Software** by Nafiz Ishtiaque. The formalization was developed with large language models. [Credits](docs/CREDITS.md) lists recorded model names and roles. Cite the checked software revision using [CITATION.cff](CITATION.cff).
 
-**Paper** by Nafiz Ishtiaque and Shanto Chakroborty, *An exact spacetime polymer gas for finite-temperature ℤ_N homological quantum codes*. Use the [companion draft](paper/draft.pdf) dated 29 December 2026 for theorem numbering and statements. See the [source fingerprints](docs/sources.sha256).
+**Paper** by Nafiz Ishtiaque and Shanto Chakroborty, *An exact spacetime polymer gas for finite-temperature ℤ_N homological quantum codes*. Use the [companion draft](paper/draft.pdf) dated 2 January 2027 for theorem numbering and statements. See the [source fingerprints](docs/sources.sha256).
 
 The software and accompanying documentation are distributed under [Apache 2.0](LICENSE). The [manuscript](paper/README.md) is excluded. Third-party dependencies retain their own licenses.
